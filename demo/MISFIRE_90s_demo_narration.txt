@@ -1,0 +1,15 @@
+MISFIRE — 90-second demo narration
+
+1. Welcome to MISFIRE, an AI-powered instruction testing platform. It goes beyond grammar to uncover ambiguity, hidden assumptions, and likely failure points.
+
+2. Here's a workplace example: check the equipment, prepare the station, clean it quickly, record the result, and fix anything that seems wrong. It sounds clear, but key terms and criteria are missing.
+
+3. Choose Analyze with Groq. MISFIRE preprocesses the instruction, sends one schema-guided request, then validates the response before presenting results. No canned analysis is used.
+
+4. The overview summarizes this live run: clarity forty-five out of one hundred, three ambiguous sentences, six hidden assumptions, two high-risk sentences, and a sixty-percent relative clarity improvement.
+
+5. Five AI personas explore different interpretations: beginner, experienced, first-time, fast, and detail-oriented. The assumption panel flags missing equipment, prerequisites, timing, terminology, safety precautions, and completion conditions. These are simulations, not real user-test results.
+
+6. Failure prediction considers unavailable resources, misunderstood or skipped steps, incomplete information, and contradictions. Each scenario includes a trigger, consequence, severity, and prevention. The sentence heatmap explains each risk and recommends a specific correction.
+
+7. Finally, the repair lab rewrites the instruction into actionable steps and marks unknown details for confirmation instead of inventing them. The revised score is seventy-two, up from forty-five — a sixty-percent relative gain. This is not a guarantee of error-free instructions. Review every change and test safety-critical procedures with real users and qualified experts.
